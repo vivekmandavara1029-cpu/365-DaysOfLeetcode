@@ -11,7 +11,7 @@ Welcome to my daily coding streak repository! This project tracks my commitment 
 
 - **📅 Start Date:** October 2, 2026 
 - **🏁 Target End Date:** october 1, 2027
-- **📈 Current Progress:** { 59 } (Updating Daily)
+- **📈 Current Progress:** { 60 } (Updating Daily)
 
 ## 🛠️ Tech Stack & Languages
 
@@ -81,6 +81,7 @@ The solutions are organized by daily logs to keep the directory clean and easy t
 * *551(student attendance record 1).cpp*:https://leetcode.com/problems/student-attendance-record-i/description/
 * *709(To Lower Case).cpp*:https://leetcode.com/problems/to-lower-case/description/
 * *643(maximum average__).cpp*:https://leetcode.com/problems/maximum-average-subarray-i/description/
+* *1876(substrings of size__).cpp*:https://leetcode.com/problems/substrings-of-size-three-with-distinct-characters/description/
 
 ## 📝 Daily Log & Milestone Index
 
@@ -144,6 +145,7 @@ The solutions are organized by daily logs to keep the directory clean and easy t
  * 057 | 0551 | student attendance record 1 | easy | [code](./) |
  * 058 | 0709 | To Lower Case | easy | [code](./) |
  * 059 | 0643 | maximum average subarray 1 | easy | [code](./) |
+ * 060 | 1876 | substrings of size three with distinct characters | easy | [code](./) |
    
 *(This table will be updated daily as I progress through the challenge!)*
 
