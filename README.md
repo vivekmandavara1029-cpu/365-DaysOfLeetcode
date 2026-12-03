@@ -11,7 +11,7 @@ Welcome to my daily coding streak repository! This project tracks my commitment 
 
 - **📅 Start Date:** October 2, 2026 
 - **🏁 Target End Date:** october 1, 2027
-- **📈 Current Progress:** { 61 } (Updating Daily)
+- **📈 Current Progress:** { 62 } (Updating Daily)
 
 ## 🛠️ Tech Stack & Languages
 
@@ -83,6 +83,7 @@ The solutions are organized by daily logs to keep the directory clean and easy t
 * *643(maximum average__).cpp*:https://leetcode.com/problems/maximum-average-subarray-i/description/
 * *1876(substrings of size__).cpp*:https://leetcode.com/problems/substrings-of-size-three-with-distinct-characters/description/
 * *2760(longest even odd__).cpp*:https://leetcode.com/problems/longest-even-odd-subarray-with-threshold/description/
+* *2090( K radius subarray averages).cpp*:https://leetcode.com/problems/k-radius-subarray-averages/description/
 
 ## 📝 Daily Log & Milestone Index
 
@@ -148,6 +149,7 @@ The solutions are organized by daily logs to keep the directory clean and easy t
  * 059 | 0643 | maximum average subarray 1 | easy | [code](./) |
  * 060 | 1876 | substrings of size three with distinct characters | easy | [code](./) |
  * 061 | 2760 | longest even odd subarray with threshold | easy | [code](./) |
+ * 062 | 2090 | K radius subarray averges | med | [code](./) |
    
 *(This table will be updated daily as I progress through the challenge!)*
 
