@@ -11,7 +11,7 @@ Welcome to my daily coding streak repository! This project tracks my commitment 
 
 - **📅 Start Date:** October 2, 2026 
 - **🏁 Target End Date:** october 1, 2027
-- **📈 Current Progress:** { 64 } (Updating Daily)
+- **📈 Current Progress:** { 65 } (Updating Daily)
 
 ## 🛠️ Tech Stack & Languages
 
@@ -86,6 +86,7 @@ The solutions are organized by daily logs to keep the directory clean and easy t
 * *2090( K radius subarray averages).cpp*:https://leetcode.com/problems/k-radius-subarray-averages/description/
 * *3258(count substrings__).cpp*:https://leetcode.com/problems/count-substrings-that-satisfy-k-constraint-i/description/
 * *3206(alternating groups 1).cpp*https://leetcode.com/problems/alternating-groups-i/description/
+* *1456(maximum number__).cpp*:https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/description/
 
 ## 📝 Daily Log & Milestone Index
 
@@ -143,7 +144,7 @@ The solutions are organized by daily logs to keep the directory clean and easy t
  * 051 | 0434 | number of segments in a string | easy | [code](./) |
  * 052 | 0392 | Is Subsequence | easy | [code](./) |
  * 053 | 0151 | reverse words in a string | med |  [code](./) |
- * 054 | 0344 |Reverse String |  easy | [code](./) |
+ * 054 | 0344 | Reverse String |  easy | [code](./) |
  * 055 | 0242 | valid anagram | easy | [code](./) |
  * 056 | 0520 | detect capital | easy | [code](./) |
  * 057 | 0551 | student attendance record 1 | easy | [code](./) |
@@ -154,6 +155,7 @@ The solutions are organized by daily logs to keep the directory clean and easy t
  * 062 | 2090 | K radius subarray averges | med | [code](./) |
  * 063 | 3258 | Count Substrings That Satisfy K-Constraint I | med | [code](./) |
  * 064 | 3206 | alternating groups 1 | med | [code](./) |
+ * 065 | 1456 | Maximum Number of Vowels in a Substring of Given Length | med | [code](./) |
    
 *(This table will be updated daily as I progress through the challenge!)*
 
