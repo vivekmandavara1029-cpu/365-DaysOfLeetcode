@@ -11,7 +11,7 @@ Welcome to my daily coding streak repository! This project tracks my commitment 
 
 - **📅 Start Date:** October 2, 2026 
 - **🏁 Target End Date:** october 1, 2027
-- **📈 Current Progress:** { 68 } (Updating Daily)
+- **📈 Current Progress:** { 69 } (Updating Daily)
 
 ## 🛠️ Tech Stack & Languages
 
@@ -90,6 +90,7 @@ The solutions are organized by daily logs to keep the directory clean and easy t
 * *1493(longest subarray__).cpp*:https://leetcode.com/problems/longest-subarray-of-1s-after-deleting-one-element/description/
 * *2024(maximum the__).cpp*:https://leetcode.com/problems/maximize-the-confusion-of-an-exam/description/
 * *1652(defuse the bomb).cpp*:https://leetcode.com/problems/defuse-the-bomb/description/
+* *424(longest repeating__).cpp*:https://leetcode.com/problems/longest-repeating-character-replacement/description/
 
 ## 📝 Daily Log & Milestone Index
 
@@ -162,6 +163,7 @@ The solutions are organized by daily logs to keep the directory clean and easy t
  * 066 | 1493 | Longest Subarray of 1's After Deleting One Element | med | [code](./) |
  * 067 | 2024 | Maximize the Confusion of an Exam | med | [code](./) |
  * 068 | 1652 | Defuse the bomb | med | [code](./) |
+ * 069 | 0424 | Longest Repeating Character Replacement | med | [code](./) |
 
    
 *(This table will be updated daily as I progress through the challenge!)*
