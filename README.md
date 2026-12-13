@@ -11,7 +11,7 @@ Welcome to my daily coding streak repository! This project tracks my commitment 
 
 - **📅 Start Date:** October 2, 2026 
 - **🏁 Target End Date:** october 1, 2027
-- **📈 Current Progress:** { 70 } (Updating Daily)
+- **📈 Current Progress:** { 71 } (Updating Daily)
 
 ## 🛠️ Tech Stack & Languages
 
@@ -92,6 +92,7 @@ The solutions are organized by daily logs to keep the directory clean and easy t
 * *1652(defuse the bomb).cpp*:https://leetcode.com/problems/defuse-the-bomb/description/
 * *424(longest repeating__).cpp*:https://leetcode.com/problems/longest-repeating-character-replacement/description/
 * *209(minimum size__).cpp*:https://leetcode.com/problems/minimum-size-subarray-sum/description/
+* *1004(max consecutive__).cpp*:https://leetcode.com/problems/max-consecutive-ones-iii/description/
 
 ## 📝 Daily Log & Milestone Index
 
@@ -166,6 +167,7 @@ The solutions are organized by daily logs to keep the directory clean and easy t
  * 068 | 1652 | Defuse the bomb | med | [code](./) |
  * 069 | 0424 | Longest Repeating Character Replacement | med | [code](./) |
  * 070 | 0209 |  Minimum Size Subarray Sum | med | [code](./) |
+ * 071 | 1004 |  Max Consecutive Ones III |  med | [code](./) |
 
    
 *(This table will be updated daily as I progress through the challenge!)*
