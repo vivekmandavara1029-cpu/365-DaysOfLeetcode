@@ -11,7 +11,7 @@ Welcome to my daily coding streak repository! This project tracks my commitment 
 
 - **📅 Start Date:** October 2, 2026 
 - **🏁 Target End Date:** october 1, 2027
-- **📈 Current Progress:** { 73 } (Updating Daily)
+- **📈 Current Progress:** { 74 } (Updating Daily)
 
 ## 🛠️ Tech Stack & Languages
 
@@ -95,6 +95,7 @@ The solutions are organized by daily logs to keep the directory clean and easy t
 * *1004(max consecutive__).cpp*:https://leetcode.com/problems/max-consecutive-ones-iii/description/
 * *003(longest substring__).cpp*:https://leetcode.com/problems/longest-substring-without-repeating-characters/description/
 * *2269(find the k beauty__).cpp*:https://leetcode.com/problems/find-the-k-beauty-of-a-number/description/
+* *1343(number of subarrays__).cpp*:https://leetcode.com/problems/number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/description/
 
 ## 📝 Daily Log & Milestone Index
 
@@ -172,6 +173,7 @@ The solutions are organized by daily logs to keep the directory clean and easy t
  * 071 | 1004 |  Max Consecutive Ones III |  med | [code](./) |
  * 072 | 0003 |  Longest Substring Without Repeating Characters | med | [code](./) |
  * 073 | 2269 | Find the K-Beauty of a Number | med | [code](./) |
+ * 074 | 1343 |  Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold | med | [code](./) |
 
 *(This table will be updated daily as I progress through the challenge!)*
 
