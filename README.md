@@ -11,7 +11,7 @@ Welcome to my daily coding streak repository! This project tracks my commitment 
 
 - **📅 Start Date:** October 2, 2026 
 - **🏁 Target End Date:** october 1, 2027
-- **📈 Current Progress:** { 75 } (Updating Daily)
+- **📈 Current Progress:** { 76 } (Updating Daily)
 
 ## 🛠️ Tech Stack & Languages
 
@@ -97,9 +97,12 @@ The solutions are organized by daily logs to keep the directory clean and easy t
 * *2269(find the k beauty__).cpp*:https://leetcode.com/problems/find-the-k-beauty-of-a-number/description/
 * *1343(number of subarrays__).cpp*:https://leetcode.com/problems/number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/description/
 * *713(subarray product__).cpp*:https://leetcode.com/problems/subarray-product-less-than-k/description/
+* *567(permutation in string).cpp*:https://leetcode.com/problems/permutation-in-string/description/
 
 ## 📝 Daily Log & Milestone Index
 
+ ARRAYS AND STRING--
+ 
    Day | Problem ID | Problem Name | Difficulty | Solution
  * 001 |  258 | add digit | easy | [code](./) |         |  
  * 002 | 2520 | count the digit that divide a number | easy | [code](./) |        
@@ -159,6 +162,9 @@ The solutions are organized by daily logs to keep the directory clean and easy t
  * 056 | 0520 | detect capital | easy | [code](./) |
  * 057 | 0551 | student attendance record 1 | easy | [code](./) |
  * 058 | 0709 | To Lower Case | easy | [code](./) |
+
+ SLIDING WINDOW--
+
  * 059 | 0643 | maximum average subarray 1 | easy | [code](./) |
  * 060 | 1876 | substrings of size three with distinct characters | easy | [code](./) |
  * 061 | 2760 | longest even odd subarray with threshold | easy | [code](./) |
@@ -176,6 +182,7 @@ The solutions are organized by daily logs to keep the directory clean and easy t
  * 073 | 2269 | Find the K-Beauty of a Number | med | [code](./) |
  * 074 | 1343 |  Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold | med | [code](./) |
  * 075 | 0713 | Subarray Product Less Than K | med | [code](./) |
+ * 076 | 0567 | Permutation in String | med | [code](./) |
 
 
 *(This table will be updated daily as I progress through the challenge!)*
