@@ -11,7 +11,7 @@ Welcome to my daily coding streak repository! This project tracks my commitment 
 
 - **📅 Start Date:** October 2, 2026 
 - **🏁 Target End Date:** october 1, 2027
-- **📈 Current Progress:** { 77 } (Updating Daily)
+- **📈 Current Progress:** { 78 } (Updating Daily)
 
 ## 🛠️ Tech Stack & Languages
 
@@ -99,6 +99,7 @@ The solutions are organized by daily logs to keep the directory clean and easy t
 * *713(subarray product__).cpp*:https://leetcode.com/problems/subarray-product-less-than-k/description/
 * *567(permutation in string).cpp*:https://leetcode.com/problems/permutation-in-string/description/
 * *2444(count subarrays__).cpp*:https://leetcode.com/problems/count-subarrays-with-fixed-bounds/description/
+* *53(Maximum Subaaray).cpp*:https://leetcode.com/problems/maximum-subarray/description/
 
 ## 📝 Daily Log & Milestone Index
 
@@ -185,6 +186,7 @@ The solutions are organized by daily logs to keep the directory clean and easy t
  * 075 | 0713 | Subarray Product Less Than K | med | [code](./) |
  * 076 | 0567 | Permutation in String | med | [code](./) |
  * 077 | 2444 | Count Subarrays With Fixed Bounds | hard | [code](./) |
+ * 078 | 0053 | Maximum Subarray | med | [code](./) |
 
 
 *(This table will be updated daily as I progress through the challenge!)*
