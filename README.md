@@ -11,7 +11,7 @@ Welcome to my daily coding streak repository! This project tracks my commitment 
 
 - **📅 Start Date:** October 2, 2026 
 - **🏁 Target End Date:** october 1, 2027
-- **📈 Current Progress:** { 80 } (Updating Daily)
+- **📈 Current Progress:** { 81 } (Updating Daily)
 
 ## 🛠️ Tech Stack & Languages
 
@@ -102,6 +102,7 @@ The solutions are organized by daily logs to keep the directory clean and easy t
 * *53(Maximum Subaaray).cpp*:https://leetcode.com/problems/maximum-subarray/description/
 * *1423(maximum points__).cpp*https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/description/
 * *1838(frequency of the__).cpp*:https://leetcode.com/problems/frequency-of-the-most-frequent-element/description/
+* *152(maximum product subarray).cpp*:https://leetcode.com/problems/maximum-product-subarray/description/
 
 ## 📝 Daily Log & Milestone Index
 
@@ -190,7 +191,8 @@ The solutions are organized by daily logs to keep the directory clean and easy t
  * 077 | 2444 | Count Subarrays With Fixed Bounds | hard | [code](./) |
  * 078 | 0053 | Maximum Subarray | med | [code](./) |
  * 079 | 1423 | Maximum Points You Can Obtain from Cards | med | [code](./) |
-  *080 | 1838 | Frequency of the Most Frequent Element | med | [code](./) |
+ * 080 | 1838 | Frequency of the Most Frequent Element | med | [code](./) |
+ * 081 | 0152 | Maximum Product Subarray | med | [code](./) |
 
 
 *(This table will be updated daily as I progress through the challenge!)*
