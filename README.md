@@ -11,7 +11,7 @@ Welcome to my daily coding streak repository! This project tracks my commitment 
 
 - **📅 Start Date:** October 2, 2026 
 - **🏁 Target End Date:** october 1, 2027
-- **📈 Current Progress:** { 82 } (Updating Daily)
+- **📈 Current Progress:** { 83 } (Updating Daily)
 
 ## 🛠️ Tech Stack & Languages
 
@@ -195,6 +195,7 @@ The solutions are organized by daily logs to keep the directory clean and easy t
  * 080 | 1838 | Frequency of the Most Frequent Element | med | [code](./) |
  * 081 | 0152 | Maximum Product Subarray | med | [code](./) |
  * 082 | 0409 | Longest Palindrome | easy | [code](./) |
+ * 083 | 0658 | Find K Closest Elements | med | [code](./) |
 
 
 *(This table will be updated daily as I progress through the challenge!)*
