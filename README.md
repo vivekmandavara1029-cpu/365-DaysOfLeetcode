@@ -3,6 +3,14 @@
 
 Welcome to my daily coding streak repository! This project tracks my commitment to solving at least **one LeetCode problem every single day** for an entire year. The goal is to build strong algorithmic intuition, master data structures, and maintain continuous coding discipline.
 
+## 🔥 My Coding Streak
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=vivekmandavara1029-cpu&theme=tokyonight)](https://git.io/streak-stats)
+
+![Total commits](https://img.shields.io/github/commit-activity/t/vivekmandavara1029-cpu/365-Daysofleetcode?label=Total%20commits)
+![Monthly commits](https://img.shields.io/github/commit-activity/m/vivekmandavara1029-cpu/365-Daysofleetcode?label=Commits%20per%20month)
+![Started](https://img.shields.io/github/created-at/vivekmandavara1029-cpu/365-Daysofleetcode?label=Started)
+![Last commit](https://img.shields.io/github/last-commit/vivekmandavara1029-cpu/365-Daysofleetcode?label=Last%20solved)
 
 ## 📊 Streak Tracker
 
