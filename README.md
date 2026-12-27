@@ -19,7 +19,7 @@ Welcome to my daily coding streak repository! This project tracks my commitment 
 
 - **📅 Start Date:** October 2, 2026 
 - **🏁 Target End Date:** october 1, 2027
-- **📈 Current Progress:** { 84 } (Updating Daily)
+- **📈 Current Progress:** { 85 } (Updating Daily)
 
 ## 🛠️ Tech Stack & Languages
 
@@ -113,6 +113,7 @@ The solutions are organized by daily logs to keep the directory clean and easy t
 * *152(maximum product subarray).cpp*:https://leetcode.com/problems/maximum-product-subarray/description/
 * *409(longest palindrome).cpp*:https://leetcode.com/problems/longest-palindrome/description/
 * *438(find all anagrams__).cpp*:https://leetcode.com/problems/find-all-anagrams-in-a-string/description/
+* *2348(number of zero__).cpp*:https://leetcode.com/problems/number-of-zero-filled-subarrays/description/
 
 ## 📝 Daily Log & Milestone Index
 
@@ -206,6 +207,7 @@ The solutions are organized by daily logs to keep the directory clean and easy t
  * 082 | 0409 | Longest Palindrome | easy | [code](./) |
  * 083 | 0658 | Find K Closest Elements | med | [code](./) |
  * 084 | 0438 | Find All Anagrams in a String | med | [code](./) |
+ * 085 | 2348 |  Number of Zero-Filled Subarrays | med | [code](./) |
 
 
 *(This table will be updated daily as I progress through the challenge!)*
