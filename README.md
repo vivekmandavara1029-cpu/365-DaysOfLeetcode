@@ -21,6 +21,22 @@ Welcome to my daily coding streak repository! This project tracks my commitment 
 - **🏁 Target End Date:** october 1, 2027
 - **📈 Current Progress:** { 86 } (Updating Daily)
 
+## Break Period: 30 december – 20 February
+
+Due to my first-year B.Tech academic commitments and end-semester examinations at Acropolis Institute of Technology and Research, I have decided to take a temporary break from my 365 Days of LeetCode challenge.
+
+During this period, I will be focusing on my academics and semester examinations instead of daily LeetCode practice and uploads.
+
+This is not the end of my coding journey. It's just a short pause to focus on another important responsibility.
+
+📅 Break Starts: 30 december 
+📅 Break Ends: 20 February
+🚀 Expected Restart: 21 February
+
+I look forward to getting back to solving problems, improving my DSA skills, and continuing my journey toward completing 365 days of LeetCode.
+
+A break doesn't mean giving up. It's just a pause before the next step
+
 ## 🛠️ Tech Stack & Languages
 
 - **Primary Language:** [ C++ 🚀]
